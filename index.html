@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/script.js" defer></script>
+  <title>Rick and Morty - Personagens</title>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1 class="title">🔫 Rick & Morty</h1>
+      <p class="subtitle">Explorador de Personagens</p>
+    </header>
+
+    <form class="search-form" id="searchForm">
+      <div class="search-group">
+        <div class="input-wrapper">
+          <label for="characterName">Buscar por Nome:</label>
+          <input 
+            type="text" 
+            name="characterName" 
+            id="characterName" 
+            placeholder="Ex: Rick, Morty, Beth..."
+            autocomplete="off"
+          >
+        </div>
+
+        <div class="input-wrapper">
+          <label for="characterId">ou por ID:</label>
+          <input 
+            type="number" 
+            name="characterId" 
+            id="characterId" 
+            placeholder="Ex: 1, 2, 3..."
+            min="1"
+          >
+        </div>
+      </div>
+
+      <div class="filter-section">
+        <h3>Informações para exibir:</h3>
+        <div class="checkbox-grid">
+          <label class="checkbox-item">
+            <input type="checkbox" name="name" id="name" checked>
+            <span>Nome</span>
+          </label>
+
+          <label class="checkbox-item">
+            <input type="checkbox" name="status" id="status" checked>
+            <span>Status</span>
+          </label>
+
+          <label class="checkbox-item">
+            <input type="checkbox" name="species" id="species" checked>
+            <span>Espécie</span>
+          </label>
+
+          <label class="checkbox-item">
+            <input type="checkbox" name="gender" id="gender">
+            <span>Gênero</span>
+          </label>
+
+          <label class="checkbox-item">
+            <input type="checkbox" name="origin" id="origin">
+            <span>Planeta de Origem</span>
+          </label>
+
+          <label class="checkbox-item">
+            <input type="checkbox" name="episode" id="episode">
+            <span>Episódios</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="button-group">
+        <button type="submit" id="btn-go" class="btn btn-search">🔍 Pesquisar</button>
+        <button type="reset" id="btn-reset" class="btn btn-reset">↻ Limpar</button>
+      </div>
+    </form>
+
+    <div id="result-style" class="result-container">
+      <img id="img" alt="Personagem" class="character-image">
+      <div id="content" class="character-info"></div>
+      <div id="error-message" class="error-message"></div>
+    </div>
+  </div>
+</body>
+</html>
